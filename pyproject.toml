@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-cli"
+version = "0.1.0"
+description = "AI Resume Parser CLI Tool"
+authors = [
+    { name = "Sidereus AI", email = "hr@sidereus-ai.com" }
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "click>=8.0",
+    "PyPDF2>=2.0",
+    "requests>=2.28",
+    "python-dotenv>=1.0"
+]
+
+[project.scripts]
+resume-cli = "resume_cli.cli:main"
